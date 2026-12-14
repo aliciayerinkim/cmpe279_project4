@@ -1,0 +1,12 @@
+http://127.0.0.1:8099/form_vuln
+-------- response (GET http://127.0.0.1:8099/form_vuln) --------
+<form action='form_vuln' method='get'><input name='q'><input type='submit'></form><div>Result: <script>alert('xss_canary_279')</script></div>
+-------- end response --------
+The above URL has reflected XSS vulnerability
+
+http://127.0.0.1:8099/form_safe
+-------- response (GET http://127.0.0.1:8099/form_safe) --------
+<form action='form_safe' method='get'><input name='q'><input type='submit'></form><div>Result: &lt;script&gt;alert(&#x27;xss_canary_279&#x27;)&lt;/script&gt;</div>
+-------- end response --------
+The above URL has no reflected XSS vulnerability
+

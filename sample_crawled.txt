@@ -1,0 +1,12 @@
+http://127.0.0.1:8099/
+a.html http://127.0.0.1:8099/b.html https://example.com/evil form_vuln form_safe logout.php
+http://127.0.0.1:8099/a.html
+/ c.html
+http://127.0.0.1:8099/b.html
+a.html
+http://127.0.0.1:8099/form_vuln
+
+http://127.0.0.1:8099/form_safe
+
+http://127.0.0.1:8099/c.html
+
